@@ -1,8 +1,8 @@
 {
  "status": "ok",
- "value": 1.821,
- "date": "2026-11-19",
+ "value": 1.786,
+ "date": "2026-12-17",
  "source": "財務省 10年ブレーク・イーブン・インフレ率(BEI)",
  "source_url": "https://www.mof.go.jp/jgbs/topics/bond/10year_inflation-indexed/bei.pdf",
- "fetched_at": "2026-12-17 23:26 JST"
+ "fetched_at": "2026-12-18 22:57 JST"
 }
